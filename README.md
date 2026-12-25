@@ -1,2 +1,2 @@
 # Classic-Times
-The code for https://classictimes.gt.gc
+The code for https://classictimes.gt.tc
